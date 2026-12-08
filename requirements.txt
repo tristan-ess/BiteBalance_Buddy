@@ -1,0 +1,4 @@
+# Only one third-party package is needed.
+# fastapi / uvicorn from the old version are no longer required.
+# NOTE: keep this file ASCII-only, or pip fails to decode it with gbk on Windows.
+openai>=2.0,<3

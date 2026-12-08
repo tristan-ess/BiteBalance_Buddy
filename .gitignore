@@ -1,0 +1,23 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- Secrets / local config ----
+# Never commit API keys. The app reads ARK_API_KEY from the environment.
+.env
+.env.*
+key.txt
+
+# ---- OS / local artifacts ----
+Thumbs.db
+.DS_Store
+ui_shot.png
+.chrome_tmp/
